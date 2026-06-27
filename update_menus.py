@@ -37,6 +37,8 @@ new_menu_html = """                    <div class="dropdown-menu">
                                 <a href="palamu-fort.html" style="padding: 0.4rem 1.2rem; font-size: 0.85rem;">- Palamu Fort</a>
                                 <a href="bit-lalpur-extension.html" style="padding: 0.4rem 1.2rem; font-size: 0.85rem;">- BIT Lalpur Extension</a>
                                 <a href="kashi-vishwanatha.html" style="padding: 0.4rem 1.2rem; font-size: 0.85rem;">- Kashi Vishwanatha</a>
+                                <a href="Inspection%20Note%20Udaipur.pdf" target="_blank" rel="noopener" style="padding: 0.4rem 1.2rem; font-size: 0.85rem;">- Udaipur Inspection Note</a>
+                                <a href="buddha%20temple%20gola%20inspection%20report.pdf" target="_blank" rel="noopener" style="padding: 0.4rem 1.2rem; font-size: 0.85rem;">- Buddha Temple Gola Inspection</a>
                             </div>
                         </div>
                     </div>"""
